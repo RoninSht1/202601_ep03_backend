@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: 567272038014.dkr.ecr.us-east-1.amazonaws.com/tienda-backend:latest 
+          image: 143193056633.dkr.ecr.us-east-1.amazonaws.com/tienda-backend:latest 
           ports:
             - containerPort: 3001
           env:
